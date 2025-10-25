@@ -1,0 +1,40 @@
+Výška bloku: 0
+Hash bloku: 00ccb9201d8bd66cb1113926b12b8c7b6de4f67352c34b823fb7fb4ac2a71f3a
+Hash předchozího: -
+Data: 9d0f9740bf708828641fecffa4c14fa25d195953b513e82203fd62533512d55d
+Data RAW: 6468
+Nonce: 493
+Obtížnost: 2
+                   
+Výška bloku: 1
+Hash bloku: 000e3c1bc0e7ffcbb9ecc5d2be72eea209cb722990ddf7d13015586592ad2a32
+Hash předchozího: 00ccb9201d8bd66cb1113926b12b8c7b6de4f67352c34b823fb7fb4ac2a71f3a
+Data: 96cd0eaa2a4cf3f0531686293de8240976d49a81aa11d9913fe4286ba1ef4c42
+Data RAW: 7781
+Nonce: 402
+Obtížnost: 3
+                   
+Výška bloku: 2
+Hash bloku: 00006f9ca409a33915630d5eb9b693e91a1b2a7fe39416e8b5c180c6348dded0
+Hash předchozího: 000e3c1bc0e7ffcbb9ecc5d2be72eea209cb722990ddf7d13015586592ad2a32
+Data: c5563da47332359ad63410769566394fe9f794a7e502f303d02899203b73d937
+Data RAW: 6861
+Nonce: 35595
+Obtížnost: 4
+                   
+Výška bloku: 3
+Hash bloku: 0000025d00c7f31cd560ed2e56bccff1d3657e0ae18419516fc6b3538d7fed7d
+Hash předchozího: 00006f9ca409a33915630d5eb9b693e91a1b2a7fe39416e8b5c180c6348dded0
+Data: 2fead305174250d45c8f773f6a64b91c8aeab006ac73b599f92b5e592b988a9d
+Data RAW: 5417
+Nonce: 2144792
+Obtížnost: 5
+                   
+Výška bloku: 4
+Hash bloku: 0000006e2ce4be5f94004de8b0d45e28ff3f8ad2eb78bdb57e2f8251b6e7b5a3
+Hash předchozího: 0000025d00c7f31cd560ed2e56bccff1d3657e0ae18419516fc6b3538d7fed7d
+Data: 50123d2a093ca2b5fb67f89a038122fb4d89e0313e939f29dace07810abdae09
+Data RAW: 2423
+Nonce: 13714090
+Obtížnost: 6
+                   

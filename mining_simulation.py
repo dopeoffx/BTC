@@ -42,7 +42,7 @@ Obtížnost: {d}
 """)
         
 def mine_blocks(n_blocks, target_difficulty):
-    f = open("output", "w")
+    f = open("output.txt", "w")
     previous_hash=None
     difficulties = build_difficulties(n_blocks, target_difficulty)
     
